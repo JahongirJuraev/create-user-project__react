@@ -1,0 +1,23 @@
+.footer {
+  background-color: rgba(153, 153, 153, 0.1);
+  padding: 20px 0;
+  text-align: center;
+  border-top: 1px solid #e9ecef;
+  width: 100%;
+  margin-top: auto; /* Это важно для прижатия к низу */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer a {
+  text-decoration: underline;
+  text-decoration-style: dashed;
+}
